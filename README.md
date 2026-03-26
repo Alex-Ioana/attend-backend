@@ -2,6 +2,13 @@
 
 This repository is the shared backend engine for Attend web and mobile clients.
 
+## Documentation
+
+- [Documentation index](docs/README.md)
+- [Project context](CONTEXT.md) — scope and boundaries for this repo
+- [Memories](MEMORIES.md) — decisions, open questions, and risks
+- [Changelog](CHANGELOG.md)
+
 ## Status
 
 This is a manual scaffold for the initial backend structure. Package installation has not been completed in this environment because the local package-manager setup is currently broken (`npm` is not usable here yet).
